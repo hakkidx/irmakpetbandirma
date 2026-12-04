@@ -5,70 +5,313 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Irmak Pet Kuaför &amp; Otel - Bandırma | Köpek Oteli, Köpek ve Kedi Kuaförü</title>
 <meta name="description" content="Bandırma’da köpek oteli ve köpek-kedi kuaförü: güvenli konaklama, makas tıraşı, hijyen bakımı, banyo, tarama, tüy renklendirme ve tırnak kesimi. Mama ve aksesuar için de bize uğrayın.">
-<meta name="theme-color" content="#7C5D94">
+<meta name="theme-color" content="#f7f4ee">
 <!-- WhatsApp / Instagram önizlemesi için (bu etiketler JavaScript ile değişmez, gerekirse elle düzenleyin) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Irmak Pet Kuaför &amp; Otel">
 <meta property="og:title" content="Irmak Pet Kuaför &amp; Otel - Bandırma">
 <meta property="og:description" content="Köpek oteli, makas tıraşı, hijyen bakımı, banyo, tüy renklendirme, mama ve aksesuar. WhatsApp’tan hemen randevu alın.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1772437883387-8076cf660c65?auto=format&fit=crop&crop=faces,entropy&q=80&w=1200&h=630">
+<meta property="og:image" content="https://images.unsplash.com/photo-1772437883387-8076cf660c65?auto=format&fit=crop&crop=faces,entropy&q=75&w=1200&h=630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%237C5D94'/%3E%3Cg fill='white'%3E%3Ccircle cx='17' cy='28' r='6'/%3E%3Ccircle cx='27' cy='18' r='6'/%3E%3Ccircle cx='39' cy='18' r='6'/%3E%3Ccircle cx='48' cy='28' r='6'/%3E%3Cellipse cx='32' cy='43' rx='13' ry='11'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { extend: {
-      colors: {
-        paper: "#fffaf6", sand: "#f6eee6", lilac: "#f0e9f6", "lilac-deep": "#dfd2ec",
-        orchid: "#8B6F9E",            // vurgu rengi (dekoratif)
-        plum: "#7C5D94", "plum-dark": "#634779", "plum-deep": "#3a2a48", // ana renk (beyaz yazıyla okunaklı)
-        ink: "#2f2536", "ink-soft": "#625869",
-        peach: "#ffd8c4", butter: "#ffe69b", coral: "#e58f6c",
-        wa: "#15803d", "wa-dark": "#116631"
-      },
-      fontFamily: {
-        display: ["Fredoka", "Nunito", "ui-rounded", "system-ui", "sans-serif"],
-        sans: ["Nunito", "ui-rounded", "system-ui", "sans-serif"]
-      },
-      boxShadow: { soft: "0 12px 30px -14px rgb(58 42 72 / .32)" }
-    } }
-  };
-</script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
-  body { background: #fffaf6; color: #2f2536; font-family: "Nunito", ui-rounded, system-ui, sans-serif; }
-  :focus-visible { outline: 3px solid #7C5D94; outline-offset: 3px; }
-  footer :focus-visible { outline-color: #ffe69b; }
-  .on-plum :focus-visible { outline-color: #fff; }
-  .nav-a[aria-current="true"] { background: #f0e9f6; color: #634779; }
-  /* Tente (fisto) kenarı */
-  .scallop { height: 18px; margin-bottom: -1px; background: radial-gradient(circle at 50% 100%, var(--c) 17.5px, transparent 18.5px) 0 0 / 36px 18px repeat-x; }
-  .scallop-paper { --c: #fffaf6; } .scallop-sand { --c: #f6eee6; } .scallop-lilac { --c: #f0e9f6; } .scallop-plum { --c: #3a2a48; }
-  .scallop-down { transform: scaleY(-1); margin: -1px 0 0; }
-  .photo { background: #f0e9f6; }
-  .photo img.is-broken { opacity: 0; }
-  .chip input:checked + span { background: #7C5D94; border-color: #7C5D94; color: #fff; }
-  .chip input:focus-visible + span { outline: 3px solid #7C5D94; outline-offset: 3px; }
-  .dock { position: fixed; inset-inline: 0; bottom: 0; z-index: 40; padding: .5rem .75rem calc(.5rem + env(safe-area-inset-bottom)); }
-  .fab { position: fixed; right: 1rem; bottom: calc(4.75rem + env(safe-area-inset-bottom)); z-index: 40; }
-  @media (min-width: 1024px) { .fab { right: 1.5rem; bottom: 1.5rem; } }
-  #lightbox::backdrop { background: rgba(58, 42, 72, .75); }
-  .tag { transform-origin: 50% 8px; animation: swing 2.4s ease-out .4s 1 both; }
-  @keyframes swing { 0% { rotate: 18deg } 25% { rotate: -13deg } 50% { rotate: 8deg } 75% { rotate: -4deg } 100% { rotate: 0deg } }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+/* ==========================================================================
+   Irmak Pet Kuaför & Otel
+   Yön: sakin, özenli, samimi. Dünya: mahalle kuaför salonu (havlu, sıcak ışık, tüy).
+   Tek aksan: markanın erik moru. Renk ve ayrıntı salonun kendi fotoğraflarında.
+   Tasarım dili: unslop (Damir Sokolovsky, @heydamir, CC BY 4.0)
+   ========================================================================== */
+:root {
+  --bg: #f7f4ee;
+  --surface: #fdfbf7;
+  --raised: #efe9df;
+  --line: rgba(31, 27, 22, 0.08);
+  --line-strong: rgba(31, 27, 22, 0.16);
+  --text: #1f1b16;
+  --text-2: #5e554a;
+  --text-3: #72695d;
+  --accent: #7c5d94;
+  --accent-hover: #634779;
+  --accent-ink: #ffffff;
+  --r-s: 6px;
+  --r-m: 10px;
+  --r-l: 16px;
+  --r-xl: 20px;
+  --font-ui: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; background: var(--bg); -webkit-text-size-adjust: 100%; }
+body { font-family: var(--font-ui); font-size: 16px; line-height: 1.6; color: var(--text-2); background: var(--bg); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul, ol { list-style: none; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--r-s); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.num { font-variant-numeric: tabular-nums; }
+
+h1, h2, h3, h4 { color: var(--text); font-weight: 500; }
+h1, h2 { font-family: var(--font-display); text-wrap: balance; }
+h1 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.08; letter-spacing: -0.02em; }
+@media (min-width: 1200px) { h1 { letter-spacing: -0.03em; } }
+h2 { font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; letter-spacing: -0.01em; }
+h3 { font-size: 20px; line-height: 1.3; }
+h4 { font-size: 17px; line-height: 1.3; }
+.lead { max-width: 36rem; font-size: 18px; line-height: 1.55; color: var(--text-2); }
+
+.wrap { width: min(1200px, 100% - 48px); margin-inline: auto; }
+.section { padding: 96px 0; border-top: 1px solid var(--line); }
+.head { max-width: 40rem; }
+.head .lead { margin-top: 12px; }
+.head-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 48px; }
+
+/* Düğmeler */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border: 1px solid transparent; border-radius: var(--r-m); font-size: 14px; font-weight: 500; line-height: 1; text-align: center; white-space: nowrap; transition: color 150ms var(--ease), background-color 150ms var(--ease), border-color 150ms var(--ease), transform 150ms var(--ease); }
+.btn:active { transform: scale(0.98); }
+.btn-lg { height: 48px; padding: 0 20px; font-size: 15px; }
+.btn-sm { height: 36px; }
+.btn-full { width: 100%; }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: var(--accent-hover); }
+.btn-secondary { background: var(--raised); color: var(--text); border-color: var(--line); }
+.btn-secondary:hover { border-color: var(--line-strong); }
+.link { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--accent-hover); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; transition: text-decoration-color 150ms var(--ease); }
+.link:hover { text-decoration-color: currentColor; }
+.i { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Tasma künyesi: imza. Hizmet ve kural ikonlarının tek kabı. */
+.pet-tag { position: relative; isolation: isolate; flex: none; display: grid; place-items: center; width: 48px; height: 48px; margin-top: 8px; border-radius: 50%; border: 1px solid var(--line-strong); background: var(--raised); color: var(--text-2); }
+.pet-tag::before { content: ""; position: absolute; z-index: -1; top: -8px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border: 1.5px solid var(--line-strong); border-radius: 50%; }
+.pet-tag svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Üst gezinme */
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--line); }
+.nav { position: relative; display: flex; align-items: center; gap: 24px; height: 64px; }
+.logo { display: flex; align-items: center; gap: 12px; border-radius: var(--r-m); }
+.logo-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: var(--r-m); background: var(--accent); color: #fff; }
+.logo-mark svg { width: 20px; height: 20px; fill: currentColor; }
+.logo-text { display: flex; flex-direction: column; gap: 4px; line-height: 1; }
+.logo-text strong { font-size: 16px; font-weight: 500; color: var(--text); }
+.logo-text span { font-size: 12px; color: var(--text-3); letter-spacing: 0.01em; }
+.nav-links { display: none; align-items: center; gap: 4px; margin-inline: auto; }
+.nav-links a { display: inline-flex; align-items: center; height: 36px; padding: 0 12px; border: 1px solid transparent; border-radius: var(--r-m); font-size: 14px; font-weight: 500; color: var(--text-2); transition: color 150ms var(--ease), background-color 150ms var(--ease), border-color 150ms var(--ease); }
+.nav-links a:hover { color: var(--text); }
+.nav-links a[aria-current="true"] { color: var(--text); background: var(--raised); border-color: var(--line); }
+.nav-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.icon-btn { display: inline-grid; place-items: center; width: 40px; height: 40px; border: 1px solid transparent; border-radius: var(--r-m); background: transparent; color: var(--text-2); transition: color 150ms var(--ease), background-color 150ms var(--ease), border-color 150ms var(--ease); }
+.icon-btn:hover { color: var(--text); background: var(--raised); border-color: var(--line); }
+.icon-btn .i { width: 18px; height: 18px; }
+.nav-wa { display: none; }
+.menu-btn .i-close { display: none; }
+.menu-btn[aria-expanded="true"] .i-open { display: none; }
+.menu-btn[aria-expanded="true"] .i-close { display: block; }
+.mobile-menu { position: absolute; top: 100%; left: -24px; right: -24px; max-height: 75vh; overflow-y: auto; padding: 0 24px 16px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.mobile-menu a { display: flex; align-items: center; gap: 12px; height: 52px; border-top: 1px solid var(--line); font-size: 17px; font-weight: 500; color: var(--text); }
+.mobile-menu a[aria-current="true"] { color: var(--accent-hover); }
+@media (min-width: 1024px) {
+  .nav-links { display: flex; }
+  .nav-wa { display: inline-flex; }
+  .menu-btn { display: none; }
+}
+
+/* Karşılama */
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.hero { padding: 48px 0 64px; }
+.hero-grid { display: grid; gap: 40px; align-items: center; }
+.hero-copy > * { animation: rise 400ms var(--ease) backwards; }
+.hero-copy > :nth-child(2) { animation-delay: 50ms; }
+.hero-copy > :nth-child(3) { animation-delay: 100ms; }
+.hero-copy .lead { margin-top: 20px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero-photo { animation: rise 400ms var(--ease) 150ms backwards; aspect-ratio: 5 / 4; overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-xl); background: var(--raised); }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+@media (min-width: 1024px) {
+  .hero { padding: 80px 0 96px; }
+  .hero-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 64px; }
+  .hero-photo { aspect-ratio: 6 / 5; }
+}
+
+/* Hizmetler ve ürünler */
+.tabs { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--surface); }
+.tab { height: 36px; padding: 0 16px; border: 1px solid transparent; border-radius: var(--r-m); background: transparent; font-size: 14px; font-weight: 500; color: var(--text-2); transition: color 150ms var(--ease), background-color 150ms var(--ease), border-color 150ms var(--ease); }
+.tab:hover { color: var(--text); }
+.tab[aria-selected="true"] { color: var(--text); background: var(--raised); border-color: var(--line); }
+.panel-head { margin-bottom: 24px; }
+.panel-head p { margin-top: 4px; }
+.offers { border-top: 1px solid var(--line); }
+.offer { display: flex; gap: 20px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.offer p { max-width: 30rem; margin-top: 8px; font-size: 15px; line-height: 1.6; }
+.offer .link { margin-top: 12px; }
+@media (min-width: 840px) {
+  .offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
+}
+
+/* Bölümler: sol başlık, sağ içerik */
+.split { display: grid; gap: 40px; align-items: start; }
+@media (min-width: 1024px) {
+  .split { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; }
+  .split .head { position: sticky; top: 96px; }
+}
+.split-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.split-cta { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
+.split-cta p { margin-top: 4px; font-size: 15px; }
+.split-cta .split-actions { margin-top: 20px; }
+
+/* Köpek oteli */
+.rules { border-bottom: 1px solid var(--line); }
+.rule { display: flex; gap: 20px; padding: 24px 0; border-top: 1px solid var(--line); }
+.dots { display: grid; gap: 8px; margin-top: 12px; }
+.dots li { position: relative; padding-left: 16px; font-size: 15px; line-height: 1.55; }
+.dots li::before { content: ""; position: absolute; left: 0; top: 10px; width: 4px; height: 4px; border-radius: 50%; background: var(--text-3); }
+.hours-card { margin-top: 24px; padding: 24px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--surface); }
+.hours-card dl { display: grid; gap: 20px; }
+.hours-card dt { font-size: 14px; font-weight: 500; color: var(--text); }
+.hours-card dd { font-size: 15px; }
+.hours-card .big { margin-top: 4px; font-size: 20px; font-weight: 500; color: var(--text); }
+.hours-card .note { margin-top: 4px; font-size: 14px; color: var(--text-3); }
+.rows { margin-top: 8px; }
+.rows li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.rows li:first-child { border-top: 0; }
+.rows li span:last-child { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+/* Hakkımızda */
+.about { display: grid; gap: 40px; align-items: center; }
+@media (min-width: 1024px) { .about { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 64px; } }
+.about-photo { aspect-ratio: 1 / 1; overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-xl); background: var(--raised); }
+.about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
+.prose { display: grid; gap: 16px; max-width: 34rem; margin-top: 24px; }
+.values { margin-top: 24px; font-size: 14px; color: var(--text-3); }
+.callout { max-width: 34rem; margin-top: 24px; padding: 16px 20px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--surface); font-size: 15px; }
+.callout strong { display: block; font-weight: 500; color: var(--text); }
+.about .btn { margin-top: 32px; }
+
+/* Galeri */
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 176px; gap: 12px; margin-top: 40px; }
+.g-big { grid-column: span 2; }
+.g-tile { display: block; width: 100%; height: 100%; padding: 0; border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; background: var(--raised); cursor: zoom-in; transition: opacity 150ms var(--ease); }
+.g-tile:hover { opacity: 0.92; }
+.g-tile img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
+@media (min-width: 640px) { .gallery { grid-auto-rows: 240px; gap: 16px; } }
+@media (min-width: 1024px) {
+  .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .g-big, .g-tall { grid-row: span 2; }
+}
+dialog { margin: auto; max-width: min(92vw, 880px); padding: 12px; border: 1px solid var(--line); border-radius: var(--r-xl); background: var(--surface); color: var(--text-2); }
+dialog::backdrop { background: rgba(31, 27, 22, 0.6); }
+dialog .dlg-top { display: flex; justify-content: flex-end; margin-bottom: 8px; }
+dialog img { max-width: 100%; max-height: 72vh; border-radius: var(--r-m); }
+dialog figcaption { margin-top: 12px; padding: 0 4px 4px; font-size: 14px; }
+
+/* Instagram */
+.ig { display: grid; gap: 32px; align-items: center; }
+@media (min-width: 1024px) { .ig { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; } }
+.ig .btn { margin-top: 24px; }
+.ig .lead { margin-top: 12px; }
+.profile { padding: 24px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--surface); }
+.profile strong { display: block; font-size: 18px; font-weight: 500; color: var(--text); }
+.profile .handle { margin-top: 4px; font-weight: 500; color: var(--accent-hover); }
+.profile .city { margin-top: 4px; font-size: 14px; color: var(--text-3); }
+
+/* Randevu formu */
+.steps { margin-top: 32px; border-bottom: 1px solid var(--line); }
+.steps li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); }
+.steps .n { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 28px; color: var(--text-3); }
+.steps p { margin-top: 4px; font-size: 15px; }
+.form-card { padding: 24px; border: 1px solid var(--line); border-radius: var(--r-xl); background: var(--surface); }
+@media (min-width: 640px) { .form-card { padding: 32px; } }
+.form-card form { display: grid; gap: 20px; }
+.label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 500; color: var(--text); }
+.label small { font-size: 14px; font-weight: 400; color: var(--text-3); }
+.field { display: block; width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: var(--r-m); background: var(--bg); transition: border-color 150ms var(--ease); }
+textarea.field { padding: 12px; resize: vertical; }
+.field::placeholder { color: var(--text-3); }
+.field:hover { border-color: var(--text-3); }
+.field:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+fieldset { border: 0; }
+legend { margin-bottom: 8px; font-size: 14px; font-weight: 500; color: var(--text); }
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.seg label { display: block; }
+.seg span { display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--line-strong); border-radius: var(--r-m); background: var(--bg); font-weight: 500; transition: color 150ms var(--ease), background-color 150ms var(--ease), border-color 150ms var(--ease); }
+.seg label:hover span { border-color: var(--text-3); }
+.seg input:checked + span { color: var(--text); background: var(--raised); border-color: var(--accent); }
+.seg input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.two { display: grid; gap: 20px; }
+@media (min-width: 640px) { .two { grid-template-columns: 1fr 1fr; align-items: end; } }
+.hotel-note { padding: 16px; border: 1px solid var(--line); border-radius: var(--r-m); background: var(--raised); font-size: 14px; line-height: 1.55; }
+.hotel-note strong { display: block; margin-bottom: 4px; font-weight: 500; color: var(--text); }
+.hotel-note label { display: flex; align-items: center; gap: 12px; margin-top: 12px; font-weight: 500; color: var(--text); }
+.hotel-note input { width: 18px; height: 18px; accent-color: var(--accent); }
+.fine { font-size: 14px; line-height: 1.55; color: var(--text-3); }
+#form-status { min-height: 24px; font-weight: 500; color: var(--accent-hover); }
+#form-status a { text-decoration: underline; text-underline-offset: 4px; }
+
+/* İletişim */
+.contact { display: grid; gap: 24px; margin-top: 48px; }
+@media (min-width: 1024px) { .contact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.info { padding: 24px; border: 1px solid var(--line); border-radius: var(--r-xl); background: var(--surface); }
+@media (min-width: 640px) { .info { padding: 32px; } }
+.info dl { display: grid; gap: 24px; margin-top: 24px; }
+.info dt { margin-bottom: 4px; font-size: 14px; font-weight: 500; color: var(--text); }
+.info address { font-style: normal; }
+.phone { font-size: 24px; font-weight: 500; color: var(--text); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; font-variant-numeric: tabular-nums; }
+.info-actions { display: grid; gap: 12px; margin-top: 32px; }
+.info-actions .pair { display: grid; gap: 12px; }
+@media (min-width: 640px) { .info-actions .pair { grid-template-columns: 1fr 1fr; } }
+.demo-note { margin-top: 24px; padding: 12px 16px; border-radius: var(--r-m); background: var(--raised); font-size: 14px; }
+.map { overflow: hidden; min-height: 400px; border: 1px solid var(--line); border-radius: var(--r-xl); background: var(--raised); }
+.map iframe { display: block; width: 100%; height: 100%; min-height: 400px; border: 0; }
+
+/* Alt bilgi */
+.footer { padding: 48px 0 32px; border-top: 1px solid var(--line); font-size: 15px; }
+.footer-grid { display: grid; gap: 32px; }
+@media (min-width: 768px) { .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.footer strong { display: block; font-size: 18px; font-weight: 500; color: var(--text); }
+.footer p { margin-top: 4px; }
+.footer a:hover { color: var(--text); }
+.footer address { font-style: normal; }
+.footer .f-links { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+@media (min-width: 768px) { .footer .f-links { grid-template-columns: 1fr; } }
+.footer .f-links a, .footer .f-contact a { display: inline-block; padding: 4px 0; }
+.footer .ig-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 4px 0; font-weight: 500; color: var(--text); }
+.copy { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--text-3); }
+
+/* Mobil hızlı eylem çubuğu */
+.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); }
+.dock .btn { height: 44px; padding: 0 8px; }
+body { padding-bottom: 72px; }
+@media (min-width: 1024px) { .dock { display: none; } body { padding-bottom: 0; } }
+
+@media (max-width: 1023px) {
+  .section { padding: 64px 0; }
+  .head-row { flex-direction: column; align-items: flex-start; gap: 24px; margin-bottom: 32px; }
+}
+@media (max-width: 639px) {
+  .wrap { width: min(1200px, 100% - 32px); }
+  .mobile-menu { left: -16px; right: -16px; padding: 0 16px 16px; }
+  .hero-actions .btn { flex: 1; }
+  .tabs { display: flex; width: 100%; }
+  .tab { flex: 1; padding: 0 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
 </style>
 </head>
 <body>
 <div id="app"></div>
-<dialog id="lightbox" aria-label="Büyütülmüş fotoğraf" class="m-auto max-w-[92vw] rounded-3xl bg-paper p-3">
-  <form method="dialog" class="mb-2 flex justify-end"><button class="cursor-pointer rounded-full bg-lilac px-5 py-2 font-bold">Kapat</button></form>
-  <img id="lightbox-img" alt="" class="max-h-[75vh] max-w-full rounded-2xl">
+<dialog id="lightbox" aria-label="Büyütülmüş fotoğraf">
+  <div class="dlg-top"><form method="dialog"><button class="btn btn-secondary btn-sm">Kapat</button></form></div>
+  <figure><img id="lightbox-img" alt=""><figcaption id="lightbox-cap"></figcaption></figure>
 </dialog>
-
 <script>
 /* =====================================================================
    SITE_CONFIG  —  DÜZENLENECEK HER ŞEY BURADA
@@ -79,20 +322,17 @@ const SITE_CONFIG = {
   // --- İşletme bilgileri ---------------------------------------------
   name: "Irmak Pet Kuaför & Otel",
   logoLines: ["Irmak Pet", "Kuaför & Otel"],       // logodaki iki satır
-  values: ["Güven", "Huzur", "Mutluluk", "Eğlence", "Sonsuz Sevgi"],   // marka değerleri (rozetler)
+  values: ["Güven", "Huzur", "Mutluluk", "Eğlence", "Sonsuz sevgi"],   // marka değerleri (Hakkımızda bölümünde tek satır)
   street: "17 Eylül Mahallesi, 1051 Sokak No:32",
   city: "Bandırma",
   region: "Balıkesir",
-
   // --- İletişim --------------------------------------------------------
   phoneLabel: "0506 137 99 07",                    // ekranda görünen telefon
   phoneIntl: "905061379907",                       // "Hemen Ara" için: 90 + numara (baştaki 0 YOK)
   whatsappNumber: "905061379907",                  // WhatsApp için: 90 + numara (baştaki 0 YOK)
   whatsappText: "Merhaba, patili dostum için randevu ve bilgi almak istiyorum.",
-
   // --- Instagram -------------------------------------------------------
   instagram: { handle: "@petgroomerirmak", url: "https://www.instagram.com/petgroomerirmak/" },
-
   // --- Google Haritalar -----------------------------------------------
   // embedSrc / directionsUrl boş ("") kalırsa adresten otomatik üretilir.
   // Kendi pininiz için: Google Haritalar > Paylaş > Haritayı yerleştir > iframe içindeki src="..." değerini
@@ -102,91 +342,84 @@ const SITE_CONFIG = {
     embedSrc: "",
     directionsUrl: ""
   },
-
   // --- Çalışma saatleri (ÖRNEKTİR: gerçek saatlerle değiştirin) ----------
   hours: [
     ["Pazartesi - Cumartesi", "09:00 - 19:00"],
     ["Pazar", "Kapalı"]
   ],
   showDemoNotes: false,   // bilgileri onaylayınca false yapın: uyarı notu kaybolur
-
   // --- Köpek Oteli ----------------------------------------------------
   // Kural gruplarını, saatleri ve mesajları buradan değiştirebilirsiniz.
-  // icon: health, shield, clock, home   renk: lilac, peach, butter, sand
+  // icon: health, shield, clock, home
   hotel: {
     serviceName: "Köpek Oteli (Konaklama)",       // randevu formundaki seçenek adı
-    title: "Köpek Oteli & Konaklama Kuralları",
+    title: "Köpek oteli ve konaklama kuralları",
     lead: "Misafirimiz sessiz, sakin ve güvenli bir ortamda kendini evinde hissetsin diye birkaç kuralımız var. Rezervasyondan önce gözden geçirmenizi rica ederiz.",
-    whatsappButton: "Köpek Oteli Rezervasyonu / Müsaitlik Sor",
+    whatsappButton: "Köpek oteli rezervasyonu / müsaitlik sor",
     whatsappText: "Merhaba, Köpek Oteli için rezervasyon ve müsaitlik bilgisi almak istiyorum.\n\nGiriş tarihi: \nÇıkış tarihi: \nPatili dostumun adı / ırkı / yaşı: ",
-    ctaTitle: "Yer var mı, birlikte bakalım.",
-    ctaText: "Konaklama tarihlerinizi WhatsApp’tan yazın, müsaitliği ve randevu saatini size bildirelim.",
+    ctaTitle: "Yer var mı, birlikte bakalım",
+    ctaText: "Konaklama tarihlerinizi WhatsApp’tan yazın, müsaitliği ve randevu saatini size bildirelim",
     rules: [
-      { icon: "health", color: "peach", title: "Giriş & Sağlık Şartları", items: [
+      { icon: "health", title: "Giriş ve sağlık şartları", items: [
         "Misafirimiz, yanında yetecek miktarda maması ve pasaportu (aşı karnesi) ile getirilmelidir.",
         "Karma, kuduz, iç-dış parazit aşıları eksik olan köpekler kesinlikle kabul edilmez.",
         "İstediği oyuncağı ve kişisel eşyalarıyla gelebilir."
       ] },
-      { icon: "shield", color: "butter", title: "Güvenlik & Ekipman Kuralları", items: [
+      { icon: "shield", title: "Güvenlik ve ekipman kuralları", items: [
         "Kırılabilecek malzemeden üretilmiş mama veya su kabı kesinlikle yasaktır.",
         "Sert tasma ve dikenli tasma yasaktır.",
         "Misafirlerimizin odasına görevli ve ailesi haricindeki kişilerin girişi yasaktır. Aileler haber verdiği sürece ziyaretçi kabul edilir."
       ] },
-      { icon: "clock", color: "lilac", title: "Randevu, Teslim & Ziyaret Saatleri", items: [
+      { icon: "clock", title: "Randevu, teslim ve ziyaret saatleri", items: [
         "Misafirlerimiz için önceden randevu oluşturulmalıdır; pati aileleri haricindeki girişler kesinlikle yasaktır.",
         "Amacımız, misafirlerimizin kendini güvende hissedeceği sessiz, sakin ve konforlu bir ortam yaratmaktır. Bu nedenle ziyaret saatleri dışındaki girişler kesinlikle yasaktır."
       ] }
     ],
-    handover: { label: "Teslim Al-Ver Saatleri", time: "10:00 - 18:00", note: "Randevu oluşturularak gerçekleşir." },
-    visits: { label: "Ziyaret Saatleri", rows: [["Hafta İçi", "17:00 - 18:00"], ["Cumartesi", "11:00 - 15:00"]] },
+    handover: { label: "Teslim al-ver saatleri", time: "10:00 - 18:00", note: "Randevu oluşturularak gerçekleşir" },
+    visits: { label: "Ziyaret saatleri", rows: [["Hafta içi", "17:00 - 18:00"], ["Cumartesi", "11:00 - 15:00"]] },
     // Randevu formunda "Köpek Oteli (Konaklama)" seçilince görünen not ve onay kutusu
     formReminder: "Karma, kuduz ve iç-dış parazit aşıları tam olmalı; aşı karnesi (pasaport) ve yetecek kadar mama yanınızda getirilmelidir. Giriş ve çıkış tarihlerini notunuza yazabilirsiniz.",
     formCheck: "Aşı karnesi tam ve maması hazır"
   },
-
   // --- Hizmetler ve ürünler (tabeladaki gibi). icon: scissors, hygiene, comb, bath, color, nail, shirt, bowl
-  //     renk: lilac, peach, butter, sand
   services: [
-    ["scissors", "Makas Tıraşı / Bakım", "Irkına, tüy yapısına ve isteğinize göre makasla şekillendirilen, dostunuza yakışan özenli bir görünüm.", "lilac"],
-    ["hygiene", "Hijyen Bakımı", "Hassas bölgelerin temizliğiyle dostunuz kendini rahat hisseder, evde de ferah olur.", "peach"],
-    ["comb", "Tarama İşlemi", "Düğümleri nazikçe açar, ölü tüyleri alır; tüyler daha hafif ve daha bakımlı görünür.", "butter"],
-    ["bath", "Banyo & Bakım", "Tüy ve cilt yapısına uygun banyo, ardından özenli kurulama: temiz ve yumuşacık tüyler.", "sand"],
-    ["color", "Tüy Renklendirme", "Dostunuza eğlenceli, renkli bir dokunuş. Renk seçenekleri ve uygunluk için önce bize danışın.", "lilac"],
-    ["nail", "Tırnak Kesimi", "Rahat adımlar için dikkatli, kontrollü ve sakin bir tırnak bakımı.", "peach"]
+    ["scissors", "Makas tıraşı / bakım", "Irkına, tüy yapısına ve isteğinize göre makasla şekillendirilen, dostunuza yakışan özenli bir görünüm."],
+    ["hygiene", "Hijyen bakımı", "Hassas bölgelerin temizliğiyle dostunuz kendini rahat hisseder, evde de ferah olur."],
+    ["comb", "Tarama işlemi", "Düğümleri nazikçe açar, ölü tüyleri alır; tüyler daha hafif ve daha bakımlı görünür."],
+    ["bath", "Banyo ve bakım", "Tüy ve cilt yapısına uygun banyo, ardından özenli kurulama: temiz ve yumuşacık tüyler."],
+    ["color", "Tüy renklendirme", "Dostunuza eğlenceli, renkli bir dokunuş. Renk seçenekleri ve uygunluk için önce bize danışın."],
+    ["nail", "Tırnak kesimi", "Rahat adımlar için dikkatli, kontrollü ve sakin bir tırnak bakımı."]
   ],
   products: [
-    ["shirt", "Giyim - Aksesuar Çeşitleri", "Dostunuzun boyuna ve tarzına uygun kıyafetler ve sevimli aksesuarlar. Güncel model ve beden için bize yazın.", "butter"],
-    ["bowl", "Kuru - Yaş Ödül Mama Çeşitleri", "Kuru mama, yaş mama ve ödül çeşitleri. Kedi ya da köpeğiniz için uygun olanı birlikte seçelim.", "sand"]
+    ["shirt", "Giyim ve aksesuar çeşitleri", "Dostunuzun boyuna ve tarzına uygun kıyafetler ve sevimli aksesuarlar. Güncel model ve beden için bize yazın."],
+    ["bowl", "Kuru, yaş ve ödül mama çeşitleri", "Kuru mama, yaş mama ve ödül çeşitleri. Kedi ya da köpeğiniz için uygun olanı birlikte seçelim."]
   ],
-
   // --- Randevu formu ---------------------------------------------------
   form: {
-    petTypes: [["Kedi", "🐱"], ["Köpek", "🐶"]],
+    petTypes: ["Kedi", "Köpek"],
     slots: ["Fark etmez", "Sabah", "Öğleden sonra", "Akşamüstü"],
     other: "Diğer / Önce bilgi almak istiyorum",
     // WhatsApp'a giden mesaj. Boş bırakılan alanın satırı otomatik çıkar.
     template: "Merhaba, randevu ve bilgi almak istiyorum.\n\nAdım: {name}\nPatili dostum: {pet}\nHizmet / Ürün: {service}\nKonaklama hazırlığı: {hotel}\nTercih ettiğim gün ve saat: {when}\nNotum: {note}"
   },
-
   // --- Görseller (tam adres ya da aynı klasördeki dosya, örn. "foto1.jpg") ----
-  // Unsplash adresleri otomatik boyutlandırılır. Fotoğraflar temsilidir.
+  // Fotoğraflar images/ klasöründe; aynı adla değiştirebilirsiniz.
 images: {
-    galleryNote: "Salonumuzdan ve otelimizden mutlu patiler.",
-    hero:  { src: "./images/hero.jpg", alt: "Irmak Pet Kuaför & Otel" },
-    about: { src: "./images/about.jpg", alt: "Irmak Pet Kuaför bakım anı" },
+    galleryNote: "Salonumuzdan ve otelimizden mutlu patiler",
+    hero:  { src: "./images/hero.jpg", alt: "Mavi papyon takmış, bakımlı bir pomeranian köpek tıraş masasında oturuyor" },
+    about: { src: "./images/about.jpg", alt: "Kırmızı koltukta uzanan gri bir fransız bulldog" },
     gallery: [
-      { src: "./images/galeri-1.jpg", alt: "Makas tıraşı", cap: "Makas zamanı" },
-      { src: "./images/galeri-2.jpg", alt: "Kedi bakımı", cap: "Pamuk gibi" },
-      { src: "./images/galeri-3.jpg", alt: "Mutlu misafirimiz", cap: "Kocaman gülüş" },
-      { src: "./images/galeri-4.jpg", alt: "Banyo ve bakım", cap: "Köpük molası" },
-      { src: "./images/galeri-5.jpg", alt: "Bakımlı dostumuz", cap: "Taptaze bakım" },
-      { src: "./images/galeri-6.jpg", alt: "Otel misafirimiz", cap: "Mutlu patiler" },
-      { src: "./images/galeri-7.jpg", alt: "Tarama işlemi", cap: "%100 Memnuniyet" },
-      { src: "./images/galeri-8.jpg", alt: "Sevimli misafirimiz", cap: ";P" }
+      { src: "./images/galeri-1.jpg", alt: "Tıraş masasında kahverengi bir poodle, çenesinin altında bir el", cap: "Makas zamanı" },
+      { src: "./images/galeri-2.jpg", alt: "Tıraş masasında oturan beyaz köpek, kulaklarında pembe tokalar", cap: "Pamuk gibi" },
+      { src: "./images/galeri-3.jpg", alt: "Boynunda pembe tasma olan, gülümseyen krem rengi köpek", cap: "Kocaman gülüş" },
+      { src: "./images/galeri-4.jpg", alt: "Banyoda ıslak tüylü, dili dışarıda küçük köpek", cap: "Köpük molası" },
+      { src: "./images/galeri-5.jpg", alt: "Mor havluya sarılmış beyaz bir kedi", cap: "Havlu keyfi" },
+      { src: "./images/galeri-6.jpg", alt: "Dili dışarıda, bakımlı açık kahverengi bir poodle", cap: "Mutlu patiler" },
+      { src: "./images/galeri-7.jpg", alt: "Pembe duvarın önünde, tıraşlı gri bir kedi", cap: "Tıraş sonrası" },
+      { src: "./images/galeri-8.jpg", alt: "Turuncu tasmalı, dili dışarıda cocker spaniel", cap: "Dil dışarıda" }
     ]
   }
 };
-
 /* =====================================================================
    Bundan sonrası sayfayı oluşturan kod. Genelde dokunmanız gerekmez.
    ===================================================================== */
@@ -200,20 +433,18 @@ const mapsEmbed = C.maps.embedSrc || `https://www.google.com/maps?q=${mq}&hl=tr&
 const mapsDir = C.maps.directionsUrl || `https://www.google.com/maps/dir/?api=1&destination=${mq}`;
 const IG = C.instagram;
 const EXT = 'target="_blank" rel="noopener noreferrer"';
-
 const isU = (u) => /images\.unsplash\.com/.test(u);
-const imgUrl = (u, w, h) => (isU(u) && !u.includes("?") ? `${u}?auto=format&fit=crop&crop=faces,entropy&q=75&w=${w}${h ? `&h=${h}` : ""}` : u);
+const imgUrl = (u, w) => (isU(u) && !u.includes("?") ? `${u}?auto=format&fit=crop&crop=faces,entropy&q=75&w=${w}` : u);
 const zoomUrl = (u) => (isU(u) && !u.includes("?") ? `${u}?auto=format&q=80&w=1600` : u);
-const Img = (p, w, h, cls = "", eager = false) =>
-  `<img src="${esc(imgUrl(p.src, w, h))}" alt="${esc(p.alt)}" loading="${eager ? "eager" : "lazy"}" decoding="async" class="h-full w-full object-cover ${cls}">`;
+const Img = (p, w, eager = false) => `<img src="${esc(imgUrl(p.src, w))}" alt="${esc(p.alt)}" decoding="async" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 
-/* ---------- ikonlar ---------- */
-const stroke = (c, inner, w = 1.9) => `<svg viewBox="0 0 24 24" class="${c}" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
-const Paw = (c = "") => `<svg viewBox="0 0 64 64" class="${c}" fill="currentColor" aria-hidden="true"><ellipse cx="13" cy="27" rx="7" ry="9" transform="rotate(-22 13 27)"/><ellipse cx="25" cy="14" rx="7" ry="9.5" transform="rotate(-6 25 14)"/><ellipse cx="41" cy="14" rx="7" ry="9.5" transform="rotate(6 41 14)"/><ellipse cx="52" cy="27" rx="7" ry="9" transform="rotate(22 52 27)"/><path d="M32 28c9 0 18 12 18 20 0 7-6 8-10 7-3-.7-5-2-8-2s-5 1.3-8 2c-4 1-10 0-10-7 0-8 9-20 18-20z"/></svg>`;
-const WaI = (c = "h-6 w-6") => stroke(c, '<path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2.5-1-1 1c-1.2-.5-2-1.3-2.5-2.5l1-1-1-2.5z"/>');
-const IgI = (c = "h-6 w-6") => stroke(c, '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/>');
-const PhoneI = (c = "h-5 w-5") => stroke(c, '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>');
-const PinI = (c = "h-5 w-5") => stroke(c, '<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>');
+/* ---------- ikonlar: tek set, 16px, 1.5 çizgi ---------- */
+const ico = (inner) => `<svg viewBox="0 0 24 24" class="i" aria-hidden="true">${inner}</svg>`;
+const WaI = () => ico('<path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2.5-1-1 1c-1.2-.5-2-1.3-2.5-2.5l1-1-1-2.5z"/>');
+const IgI = () => ico('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/>');
+const PhoneI = () => ico('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>');
+const PinI = () => ico('<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>');
+const PawMark = `<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="13" cy="27" rx="7" ry="9" transform="rotate(-22 13 27)"/><ellipse cx="25" cy="14" rx="7" ry="9.5" transform="rotate(-6 25 14)"/><ellipse cx="41" cy="14" rx="7" ry="9.5" transform="rotate(6 41 14)"/><ellipse cx="52" cy="27" rx="7" ry="9" transform="rotate(22 52 27)"/><path d="M32 28c9 0 18 12 18 20 0 7-6 8-10 7-3-.7-5-2-8-2s-5 1.3-8 2c-4 1-10 0-10-7 0-8 9-20 18-20z"/></svg>`;
 const SVC = {
   scissors: '<circle cx="13" cy="35" r="6"/><circle cx="35" cy="35" r="6"/><path d="M17 31 34 7M31 31 14 7"/>',
   hygiene: '<path d="M24 5c7 9 13 15 13 23a13 13 0 0 1-26 0c0-8 6-14 13-23z"/><path d="M18 30a6 6 0 0 0 6 6"/><path d="M40 6v8M36 10h8"/>',
@@ -228,339 +459,298 @@ const SVC = {
   home: '<path d="M6 22 24 7l18 15M11 19v22h26V19"/><path d="M20 41V30h8v11"/>',
   bowl: '<path d="M6 24h36c0 9-7 16-18 16S6 33 6 24z"/><path d="M17 40l-2 4M31 40l2 4"/><circle cx="16" cy="17" r="3"/><circle cx="24" cy="12" r="3"/><circle cx="32" cy="17" r="3"/>'
 };
-const SvcIcon = (n) => `<svg viewBox="0 0 48 48" class="h-10 w-10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SVC[n] || SVC.scissors}</svg>`;
+const Tag = (n) => `<span class="pet-tag" aria-hidden="true"><svg viewBox="0 0 48 48">${SVC[n]}</svg></span>`;
 
-/* ---------- ortak sınıflar ---------- */
-const btn = "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-center font-display text-lg font-medium transition duration-200 hover:-translate-y-0.5";
-const primary = `${btn} bg-plum text-white shadow-soft hover:bg-plum-dark`;
-const secondary = `${btn} border-2 border-plum/30 bg-white text-plum-dark hover:border-plum hover:bg-lilac`;
-const whatsapp = `${btn} bg-wa text-white shadow-soft hover:bg-wa-dark`;
-const wrap = "mx-auto w-full max-w-6xl px-5 sm:px-8";
-const h2 = "font-display text-3xl font-semibold leading-tight text-balance sm:text-4xl lg:text-[2.75rem]";
-const field = "mt-1.5 block min-h-12 w-full rounded-2xl border-2 border-plum/25 bg-white px-4 py-3 text-ink placeholder:text-ink-soft/70 hover:border-plum/50";
-const label = "block font-display text-lg font-medium";
-const optional = '<span class="font-sans text-base font-normal text-ink-soft"> (isteğe bağlı)</span>';
-
-const nav = [["hizmetler", "Hizmetlerimiz"], ["otel", "Köpek Oteli"], ["hakkimizda", "Hakkımızda"], ["galeri", "Galeri"], ["randevu", "Randevu"], ["iletisim", "İletişim"]];
+/* ---------- içerik ---------- */
+const nav = [["hizmetler", "Hizmetlerimiz"], ["otel", "Köpek oteli"], ["hakkimizda", "Hakkımızda"], ["galeri", "Galeri"], ["randevu", "Randevu"], ["iletisim", "İletişim"]];
 const groups = [
-  { id: "hizmet", tab: "Kuaför & Bakım", title: "Pet Kuaför & Bakım Hizmetleri", lead: "Irkına, tüy yapısına ve huyuna göre, sakin ve özenli bir bakım.", kind: "service", items: C.services },
-  { id: "urun", tab: "Pet Shop & Ürünler", title: "Pet Shop & Ürün Çeşitleri", lead: "Günlük ihtiyaçlardan sevimli detaylara, dostunuz için seçtiklerimiz.", kind: "product", items: C.products }
+  { id: "hizmet", tab: "Kuaför ve bakım", title: "Pet kuaför ve bakım hizmetleri", lead: "Irkına, tüy yapısına ve huyuna göre, sakin ve özenli bir bakım", kind: "service", items: C.services },
+  { id: "urun", tab: "Pet shop ve ürünler", title: "Pet shop ve ürün çeşitleri", lead: "Günlük ihtiyaçlardan sevimli detaylara, dostunuz için seçtiklerimiz", kind: "product", items: C.products }
 ];
 const msg = {
   service: (t) => `Merhaba, “${t}” hizmeti için randevu ve bilgi almak istiyorum.`,
   product: (t) => `Merhaba, “${t}” hakkında bilgi almak istiyorum.`
 };
 const steps = [
-  ["Formu doldurun", "Patili dostunuzu ve istediğiniz hizmet ya da ürünü seçin."],
-  ["WhatsApp’ta mesaj hazır", "Bilgileriniz Türkçe bir mesaja dönüşür; göndermeden önce düzenleyebilirsiniz."],
-  ["Size dönüş yapalım", "Uygun gün ve saati birlikte netleştirip randevunuzu onaylarız."]
+  ["Formu doldurun", "Patili dostunuzu ve istediğiniz hizmet ya da ürünü seçin"],
+  ["WhatsApp’ta mesaj hazır", "Bilgileriniz Türkçe bir mesaja dönüşür; göndermeden önce düzenleyebilirsiniz"],
+  ["Size dönüş yapalım", "Uygun gün ve saati birlikte netleştirip randevunuzu onaylarız"]
 ];
-
-const Logo = () => `<span class="flex items-center gap-2.5"><span class="grid h-11 w-11 shrink-0 -rotate-6 place-items-center rounded-[45%_55%_50%_50%] bg-lilac-deep text-plum-deep">${Paw("h-6 w-6")}</span><span class="font-display leading-none"><span class="block text-xl font-semibold">${esc(C.logoLines[0])}</span><span class="block text-sm font-medium text-ink-soft">${esc(C.logoLines[1])}</span></span></span>`;
-
-const Card = (g, [icon, title, text, color]) => `
-  <li class="relative flex flex-col rounded-[2rem] border border-plum/15 bg-white px-6 pb-6 pt-14 text-center shadow-soft">
-    <span class="absolute -top-8 left-1/2 grid h-[4.5rem] w-[4.5rem] -translate-x-1/2 place-items-center rounded-[42%_58%_52%_48%] text-plum-deep bg-${esc(color)}">${SvcIcon(icon)}</span>
-    <h4 class="font-display text-xl font-semibold">${esc(title)}</h4>
-    <p class="mx-auto mt-2 max-w-xs leading-relaxed text-ink-soft">${esc(text)}</p>
-    <div class="mt-auto pt-5"><a href="${esc(waLink(msg[g.kind](title)))}" ${EXT} class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-wa px-4 py-2 text-center font-display text-base font-medium leading-tight text-white transition hover:bg-wa-dark">${WaI("h-5 w-5 shrink-0")}WhatsApp’tan Randevu / Bilgi Al</a></div>
+const Logo = () => `<span class="logo"><span class="logo-mark">${PawMark}</span><span class="logo-text"><strong>${esc(C.logoLines[0])}</strong><span>${esc(C.logoLines[1])}</span></span></span>`;
+const Offer = (g, [icon, title, text]) => `
+  <li class="offer">${Tag(icon)}
+    <div>
+      <h4>${esc(title)}</h4>
+      <p>${esc(text)}</p>
+      <a class="link" href="${esc(waLink(msg[g.kind](title)))}" ${EXT}>${WaI()}WhatsApp’tan randevu / bilgi al</a>
+    </div>
   </li>`;
-
 const gallery = C.images.gallery.map((p, i) => {
   const big = i === 0 || i === 5, tall = i > 5;
-  const cls = big ? "col-span-2 lg:row-span-2" : tall ? "lg:row-span-2" : "";
-  return `<li class="${cls}"><button type="button" data-zoom="${esc(zoomUrl(p.src))}" data-alt="${esc(p.alt)}" aria-label="Büyüt: ${esc(p.alt)}" class="photo group relative block h-full w-full cursor-zoom-in overflow-hidden rounded-[1.75rem] shadow-soft">${Img(p, big ? 900 : 480, big ? 720 : 480, "transition duration-500 group-hover:scale-105")}<span class="absolute bottom-3 left-3 rounded-full bg-white/95 px-3 py-1 font-display text-sm font-medium">${esc(p.cap || "")}</span></button></li>`;
+  return `<li class="${big ? "g-big" : tall ? "g-tall" : ""}"><button type="button" class="g-tile" data-zoom="${esc(zoomUrl(p.src))}" data-alt="${esc(p.alt)}" data-cap="${esc(p.cap || "")}" aria-label="Büyüt: ${esc(p.alt)}">${Img(p, big ? 900 : 480)}</button></li>`;
 }).join("");
-
 const H = C.hotel;
-const Values = (cls = "") => `<ul aria-label="Değerlerimiz" class="flex flex-wrap gap-2.5 ${cls}">${C.values.map((v) => `<li class="inline-flex items-center gap-2 rounded-full border border-plum/15 bg-white px-4 py-2 font-display text-base font-medium text-plum-dark shadow-soft">${Paw("h-4 w-4 text-coral")}${esc(v)}</li>`).join("")}</ul>`;
-
-const RuleCard = (g, i) => `
-  <li class="flex flex-col rounded-[2rem] border border-plum/15 bg-white p-6 shadow-soft sm:p-7">
-    <span class="grid h-16 w-16 place-items-center rounded-[42%_58%_52%_48%] text-plum-deep bg-${esc(g.color)}">${SvcIcon(g.icon)}</span>
-    <h3 class="mt-5 font-display text-xl font-semibold leading-snug">${esc(g.title)}</h3>
-    <ul class="mt-4 space-y-3.5">${g.items.map((t) => `<li class="flex gap-3 leading-relaxed">${Paw("mt-1.5 h-4 w-4 shrink-0 text-orchid")}<span>${esc(t)}</span></li>`).join("")}</ul>
-    ${i === H.rules.length - 1 ? `
-    <div class="mt-auto pt-6"><dl class="space-y-3 rounded-2xl bg-lilac p-4">
-      <div><dt class="font-display font-semibold">${esc(H.handover.label)}</dt><dd class="text-2xl font-extrabold text-plum-dark">${esc(H.handover.time)}</dd><dd class="text-sm text-ink-soft">${esc(H.handover.note)}</dd></div>
-      <div class="border-t border-plum/15 pt-3"><dt class="font-display font-semibold">${esc(H.visits.label)}</dt><dd><ul class="mt-1 divide-y divide-plum/10">${H.visits.rows.map(([d, h]) => `<li class="flex justify-between gap-4 py-1.5"><span>${esc(d)}</span><span class="font-extrabold text-plum-dark">${esc(h)}</span></li>`).join("")}</ul></dd></div>
-    </dl></div>` : ""}
+const Rule = (g) => `
+  <li class="rule">${Tag(g.icon)}
+    <div>
+      <h3>${esc(g.title)}</h3>
+      <ul class="dots">${g.items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+    </div>
   </li>`;
-
 const hotelOption = `<optgroup label="Konaklama"><option value="${esc(H.serviceName)}">${esc(H.serviceName)}</option></optgroup>`;
 const serviceOptions = hotelOption + groups.map((g) => `<optgroup label="${esc(g.title)}">${g.items.map((it) => `<option value="${esc(it[1])}">${esc(it[1])}</option>`).join("")}</optgroup>`).join("");
+const optional = '<small> (isteğe bağlı)</small>';
 
 document.getElementById("app").innerHTML = `
-<a href="#icerik" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-white focus:px-4 focus:py-2">İçeriğe geç</a>
-
-<header class="sticky top-0 z-50 px-3 pt-3">
-  <nav aria-label="Ana menü" class="relative mx-auto max-w-6xl rounded-[2rem] border border-plum/15 bg-white/95 shadow-soft backdrop-blur">
-    <div class="flex items-center justify-between gap-2 py-2 pl-3 pr-2">
-      <a href="#ana-sayfa" aria-label="${esc(C.name)}, ana sayfa" class="rounded-full">${Logo()}</a>
-      <ul class="hidden items-center gap-0.5 lg:flex">${nav.map(([id, t]) => `<li><a data-nav href="#${id}" class="nav-a block rounded-full px-2.5 py-2 font-bold xl:px-3.5 transition hover:bg-lilac">${t}</a></li>`).join("")}</ul>
-      <div class="flex items-center gap-2">
-        <a href="${esc(IG.url)}" ${EXT} aria-label="Instagram’da takip edin: ${esc(IG.handle)}" class="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full bg-lilac px-2.5 font-display font-medium text-plum-dark transition hover:bg-lilac-deep xl:px-4">${IgI()}<span class="hidden xl:inline">Instagram</span></a>
-        <a href="${esc(waLink(C.whatsappText))}" ${EXT} class="hidden min-h-11 items-center justify-center gap-2 rounded-full bg-wa px-4 py-2 font-display text-base font-medium text-white transition hover:bg-wa-dark lg:inline-flex xl:px-5">${WaI()}WhatsApp</a>
-        <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menüyü aç" class="grid h-12 w-12 cursor-pointer place-items-center rounded-full bg-lilac lg:hidden">
-          <svg viewBox="0 0 24 24" class="h-6 w-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path id="ico-open" d="M4 7h16M4 12h16M4 17h16"/><path id="ico-close" class="hidden" d="M6 6l12 12M18 6 6 18"/></svg>
-        </button>
-      </div>
+<a href="#icerik" class="sr-only" id="skip">İçeriğe geç</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Ana menü">
+    <a href="#ana-sayfa" aria-label="${esc(C.name)}, ana sayfa">${Logo()}</a>
+    <ul class="nav-links">${nav.map(([id, t]) => `<li><a data-nav href="#${id}">${t}</a></li>`).join("")}</ul>
+    <div class="nav-actions">
+      <a class="icon-btn" href="${esc(IG.url)}" ${EXT} aria-label="Instagram’da takip edin: ${esc(IG.handle)}">${IgI()}</a>
+      <a class="btn btn-primary btn-sm nav-wa" href="${esc(waLink(C.whatsappText))}" ${EXT}>${WaI()}WhatsApp</a>
+      <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menüyü aç">
+        <svg viewBox="0 0 24 24" class="i i-open" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg viewBox="0 0 24 24" class="i i-close" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
     </div>
-    <ul id="mobile-menu" class="hidden absolute inset-x-0 top-full mt-2 max-h-[75vh] overflow-y-auto rounded-[2rem] border border-plum/15 bg-white p-3 shadow-soft">
-      ${nav.map(([id, t]) => `<li><a data-nav href="#${id}" class="nav-a flex items-center gap-3 rounded-2xl px-4 py-3 font-display text-lg">${Paw("h-4 w-4 text-coral")}${t}</a></li>`).join("")}
-      <li><a href="${esc(IG.url)}" ${EXT} class="flex items-center gap-3 rounded-2xl px-4 py-3 font-display text-lg text-plum-dark">${IgI("h-5 w-5")}Instagram’da Takip Et</a></li>
-      <li><a href="${esc(waLink(C.whatsappText))}" ${EXT} class="flex items-center gap-3 rounded-2xl px-4 py-3 font-display text-lg text-wa">${WaI("h-5 w-5")}WhatsApp’tan Yazın</a></li>
+    <ul id="mobile-menu" class="mobile-menu" hidden>
+      ${nav.map(([id, t]) => `<li><a data-nav href="#${id}">${t}</a></li>`).join("")}
+      <li><a href="${esc(IG.url)}" ${EXT}>${IgI()}Instagram’da takip edin</a></li>
+      <li><a href="${esc(waLink(C.whatsappText))}" ${EXT}>${WaI()}WhatsApp’tan yazın</a></li>
     </ul>
   </nav>
 </header>
-
 <main id="icerik">
   <!-- Karşılama -->
-  <section id="ana-sayfa" class="relative -mt-20 overflow-hidden bg-lilac pt-28 lg:pt-32">
-    <div class="${wrap} grid items-center gap-10 pb-20 lg:grid-cols-[1.05fr_.95fr] lg:gap-14 lg:pb-24">
-      <div class="text-center lg:text-left">
-        <p class="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 font-display text-lg font-semibold text-plum-dark shadow-soft">${Paw("h-5 w-5 text-coral")}${esc(C.name)}</p>
-        <h1 class="font-display text-[2.6rem] font-semibold leading-[1.08] text-balance sm:text-6xl lg:text-[3.5rem] xl:text-[3.75rem]">Patili dostunuz mis gibi, bakımlı ve mutlu olsun! <span class="whitespace-nowrap">🐾</span></h1>
-        <p class="mx-auto mt-5 max-w-lg text-lg leading-relaxed sm:text-xl lg:mx-0">${esc(C.city)}’daki pet kuaför ve köpek oteli adresiniz: makas tıraşından hijyen bakımına, banyodan tüy renklendirmeye, güvenli konaklamadan mama ve aksesuara her şey tek yerde.</p>
-        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start">
-          <a href="${esc(waLink(C.whatsappText))}" ${EXT} class="${whatsapp} whitespace-nowrap">${WaI()}WhatsApp’tan Randevu Al</a>
-          <a href="#otel" class="${secondary} whitespace-nowrap">Köpek Oteli</a>
-          <a href="#hizmetler" class="${secondary} whitespace-nowrap">Hizmetlerimiz</a>
-        </div>
-        <ul class="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 font-bold text-ink-soft lg:justify-start">
-          <li class="inline-flex items-center gap-1.5">${PinI("h-5 w-5 text-plum")}${esc(C.city)}, ${esc(C.region)}</li>
-          <li><a href="${esc(IG.url)}" ${EXT} class="inline-flex items-center gap-1.5 hover:underline">${IgI("h-5 w-5 text-plum")}${esc(IG.handle)}</a></li>
-        </ul>
-      </div>
-      <div class="relative order-first mx-auto w-full max-w-[17rem] sm:max-w-sm lg:order-none lg:max-w-md">
-        <div class="absolute -inset-3 translate-x-3 translate-y-3 rounded-[48%_48%_2.5rem_2.5rem] bg-lilac-deep" aria-hidden="true"></div>
-        <div class="photo relative aspect-square overflow-hidden rounded-[48%_48%_2.5rem_2.5rem] border-[6px] border-white sm:aspect-[4/5]">${Img(C.images.hero, 800, 1000, "", true)}</div>
-        <div class="tag absolute -left-8 bottom-2 scale-90 sm:bottom-8 sm:scale-100" aria-hidden="true">
-          <span class="mx-auto block h-5 w-5 rounded-full border-4 border-plum/50"></span>
-          <span class="-mt-1 grid h-24 w-24 place-items-center rounded-full border-4 border-white bg-butter text-center shadow-soft"><span class="font-display text-sm font-semibold leading-tight">${Paw("mx-auto mb-1 h-6 w-6")}Sevgiyle<br>bakım</span></span>
+  <section id="ana-sayfa" class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>${esc(C.city)}’da köpek ve kedi kuaförü, köpek oteli ve pet shop</h1>
+        <p class="lead">Makas tıraşı, hijyen bakımı, banyo, tarama ve tüy renklendirme. Güvenli konaklama için köpek oteli, mama ve aksesuar için pet shop. Hepsi aynı adreste.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="${esc(waLink(C.whatsappText))}" ${EXT}>${WaI()}WhatsApp’tan randevu alın</a>
+          <a class="btn btn-secondary btn-lg" href="#hizmetler">Hizmetlerimiz</a>
         </div>
       </div>
+      <div class="hero-photo">${Img(C.images.hero, 1100, true)}</div>
     </div>
-    <div class="scallop scallop-paper" aria-hidden="true"></div>
   </section>
 
   <!-- Hizmetler ve ürünler -->
-  <section id="hizmetler" class="py-20 lg:py-28">
-    <div class="${wrap}">
-      <h2 class="${h2} mx-auto max-w-2xl text-center">Dostunuz için ihtiyacı olan her şey, tek adreste.</h2>
-      <p class="mx-auto mt-4 max-w-xl text-center text-lg leading-relaxed text-ink-soft">Randevu ve ürün bilgisi için istediğiniz kartın altındaki WhatsApp butonuna dokunmanız yeterli.</p>
-      <div id="svc-tabs" role="tablist" aria-label="Hizmet ve ürün kategorileri" class="mx-auto mt-8 flex w-fit max-w-full gap-1 rounded-full border border-plum/15 bg-white p-1.5 shadow-soft">
-        ${groups.map((g, i) => `<button id="tab-${g.id}" role="tab" type="button" aria-controls="panel-${g.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" class="min-h-12 cursor-pointer rounded-full px-4 font-display text-base font-medium text-plum-dark transition aria-selected:bg-plum aria-selected:text-white aria-[selected=false]:hover:bg-lilac sm:px-6 sm:text-lg">${g.tab}</button>`).join("")}
+  <section id="hizmetler" class="section">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="head">
+          <h2>Dostunuz için ihtiyacı olan her şey tek adreste</h2>
+          <p class="lead">Randevu ve ürün bilgisi için ilgili satırdaki WhatsApp bağlantısına dokunmanız yeterli</p>
+        </div>
+        <div id="svc-tabs" class="tabs" role="tablist" aria-label="Hizmet ve ürün kategorileri">
+          ${groups.map((g, i) => `<button id="tab-${g.id}" class="tab" role="tab" type="button" aria-controls="panel-${g.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${g.tab}</button>`).join("")}
+        </div>
       </div>
       ${groups.map((g, i) => `
-      <div id="panel-${g.id}" role="tabpanel" aria-labelledby="tab-${g.id}" class="${i === 0 ? "" : "hidden"}">
-        <div class="mx-auto mt-12 max-w-2xl text-center"><h3 class="font-display text-2xl font-semibold sm:text-3xl">${g.title}</h3><p class="mt-2 text-lg leading-relaxed text-ink-soft">${g.lead}</p></div>
-        <ul class="mt-14 grid gap-x-6 gap-y-12 ${g.items.length > 3 ? "sm:grid-cols-2 lg:grid-cols-3" : "mx-auto max-w-3xl sm:grid-cols-2"}">${g.items.map((it) => Card(g, it)).join("")}</ul>
+      <div id="panel-${g.id}" role="tabpanel" aria-labelledby="tab-${g.id}"${i === 0 ? "" : " hidden"}>
+        <div class="panel-head"><h3>${g.title}</h3><p>${g.lead}</p></div>
+        <ul class="offers">${g.items.map((it) => Offer(g, it)).join("")}</ul>
       </div>`).join("")}
     </div>
   </section>
 
   <!-- Köpek Oteli -->
-  <div class="scallop scallop-lilac" aria-hidden="true"></div>
-  <section id="otel" class="bg-lilac py-20 lg:py-28">
-    <div class="${wrap}">
-      <div class="mx-auto max-w-3xl text-center">
-        <span class="mx-auto grid h-16 w-16 place-items-center rounded-[42%_58%_52%_48%] bg-white text-plum-deep shadow-soft">${SvcIcon("home")}</span>
-        <h2 class="${h2} mt-5">${esc(H.title)}</h2>
-        <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed">${esc(H.lead)}</p>
-        ${Values("mt-7 justify-center")}
+  <section id="otel" class="section">
+    <div class="wrap split">
+      <div class="head">
+        <h2>${esc(H.title)}</h2>
+        <p class="lead">${esc(H.lead)}</p>
+        <div class="split-cta">
+          <h3>${esc(H.ctaTitle)}</h3>
+          <p>${esc(H.ctaText)}</p>
+          <div class="split-actions">
+            <a class="btn btn-primary" href="${esc(waLink(H.whatsappText))}" ${EXT}>${WaI()}${esc(H.whatsappButton)}</a>
+            <a class="btn btn-secondary" href="#randevu" data-pick-hotel>Formdan talep oluştur</a>
+          </div>
+        </div>
       </div>
-      <ul class="mt-12 grid gap-6 lg:grid-cols-3">${H.rules.map(RuleCard).join("")}</ul>
-      <div class="mt-10 flex flex-col items-start justify-between gap-6 rounded-[2rem] border-2 border-plum/20 bg-white p-6 shadow-soft sm:p-9 lg:flex-row lg:items-center">
-        <div class="max-w-xl"><h3 class="font-display text-2xl font-semibold">${esc(H.ctaTitle)}</h3><p class="mt-2 text-lg leading-relaxed text-ink-soft">${esc(H.ctaText)}</p></div>
-        <div class="flex w-full flex-col gap-3 sm:flex-row lg:w-auto lg:shrink-0">
-          <a href="${esc(waLink(H.whatsappText))}" ${EXT} class="${whatsapp}">${WaI()}${esc(H.whatsappButton)}</a>
-          <a href="#randevu" data-pick-hotel class="${secondary}">Formdan Talep Oluştur</a>
+      <div>
+        <ul class="rules">${H.rules.map(Rule).join("")}</ul>
+        <div class="hours-card">
+          <dl>
+            <div><dt>${esc(H.handover.label)}</dt><dd class="big num">${esc(H.handover.time)}</dd><dd class="note">${esc(H.handover.note)}</dd></div>
+            <div><dt>${esc(H.visits.label)}</dt><dd><ul class="rows">${H.visits.rows.map(([d, h]) => `<li><span>${esc(d)}</span><span>${esc(h)}</span></li>`).join("")}</ul></dd></div>
+          </dl>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Hakkımızda -->
-  <div class="bg-lilac" aria-hidden="true"><div class="scallop scallop-sand"></div></div>
-  <section id="hakkimizda" class="bg-sand py-20 lg:py-28">
-    <div class="${wrap} grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
-      <div class="relative mx-auto w-full max-w-lg">
-        <div class="photo aspect-[5/6] overflow-hidden rounded-[2.5rem_45%_2.5rem_45%] border-[6px] border-white shadow-soft">${Img(C.images.about, 800, 960)}</div>
-        ${Paw("absolute -right-2 -top-6 h-14 w-14 rotate-[24deg] text-orchid")}
-      </div>
+  <section id="hakkimizda" class="section">
+    <div class="wrap about">
+      <div class="about-photo">${Img(C.images.about, 900)}</div>
       <div>
-        <h2 class="${h2}">Onlar sadece birer evcil hayvan değil, ailemizin bir parçası.</h2>
-        <div class="mt-6 max-w-prose space-y-4 text-lg leading-relaxed">
+        <h2>Onlar sadece birer evcil hayvan değil, ailemizin bir parçası</h2>
+        <div class="prose">
           <p>Düzenli ve özenli bakım, dostlarımızın yalnızca güzel görünmesi için değil, kendilerini rahat hissetmeleri için de önemlidir. Taranmış tüyler, temiz bir deri ve bakımlı patiler günlük hayatlarını kolaylaştırır.</p>
           <p>Her can farklıdır: Kimi meraklıdır, kimi biraz çekingen. Bu yüzden bakım sırasında sakin bir yaklaşım, sabır ve nazik dokunuşlar büyük fark yaratır.</p>
           <p>Köpek Oteli’mizde de aynı anlayışla, misafirlerimizi güvenli, huzurlu ve sevgi dolu bir ortamda ağırlıyoruz.</p>
         </div>
-        ${Values("mt-6")}
-        <p class="mt-7 rounded-3xl border-2 border-dashed border-plum/30 bg-white p-5 leading-relaxed"><strong class="font-display text-lg font-semibold">Gelmeden önce küçük bir not:</strong><br>Dostunuzun hassasiyetlerini, huylarını ve sevmediği şeyleri bizimle paylaşabilirsiniz.</p>
-        <a href="#randevu" class="${primary} mt-7">Randevu Talebi Oluştur</a>
+        <p class="values">${C.values.map(esc).join(" · ")}</p>
+        <p class="callout"><strong>Gelmeden önce küçük bir not</strong>Dostunuzun hassasiyetlerini, huylarını ve sevmediği şeyleri bizimle paylaşabilirsiniz.</p>
+        <a class="btn btn-secondary" href="#randevu">Randevu talebi oluştur</a>
       </div>
     </div>
   </section>
-  <div class="scallop scallop-sand scallop-down" aria-hidden="true"></div>
 
   <!-- Galeri -->
-  <section id="galeri" class="py-20 lg:py-28">
-    <div class="${wrap}">
-      <h2 class="${h2} text-center">Mutlu patilerden küçük kareler 🐾</h2>
-      <p class="mt-3 text-center text-ink-soft">${esc(C.images.galleryNote)}</p>
-      <ul class="mt-10 grid auto-rows-[11rem] grid-cols-2 gap-3 sm:auto-rows-[15rem] sm:gap-5 lg:grid-cols-4">${gallery}</ul>
+  <section id="galeri" class="section">
+    <div class="wrap">
+      <div class="head">
+        <h2>Mutlu patilerden küçük kareler</h2>
+        <p class="lead">${esc(C.images.galleryNote)}</p>
+      </div>
+      <ul class="gallery">${gallery}</ul>
     </div>
   </section>
 
   <!-- Instagram -->
-  <section id="instagram" class="pb-20 lg:pb-28">
-    <div class="${wrap}">
-      <div class="on-plum relative grid items-center gap-8 overflow-hidden rounded-[2.5rem] bg-plum p-7 text-white shadow-soft sm:p-12 lg:grid-cols-[1.1fr_.9fr] lg:gap-14">
-        ${Paw("absolute -left-6 -top-6 h-32 w-32 -rotate-12 text-white/10")}
-        <div class="relative">
-          <h2 class="${h2}">Instagram’da Bizi Takip Edin</h2>
-          <p class="mt-4 max-w-md text-lg leading-relaxed">Yeni ürünleri, mutlu patileri ve güncel paylaşımlarımızı ${esc(IG.handle)} hesabımızdan takip edin.</p>
-          <a href="${esc(IG.url)}" ${EXT} class="${btn} mt-7 bg-white text-plum-dark hover:bg-lilac">${IgI()}Instagram’da Takip Et</a>
-        </div>
-        <div class="relative flex items-center gap-4 rounded-[2rem] bg-white p-5 text-ink shadow-soft">
-          <span class="grid h-16 w-16 shrink-0 place-items-center rounded-[45%_55%_50%_50%] bg-peach text-plum-deep">${Paw("h-8 w-8")}</span>
-          <div><p class="font-display text-xl font-semibold leading-tight">${esc(C.name)}</p><p class="mt-1 font-bold text-plum-dark">${esc(IG.handle)}</p><p class="text-sm text-ink-soft">${esc(C.city)}, ${esc(C.region)}</p></div>
-        </div>
+  <section id="instagram" class="section">
+    <div class="wrap ig">
+      <div>
+        <h2>Instagram’da bizi takip edin</h2>
+        <p class="lead">Yeni ürünleri, mutlu patileri ve güncel paylaşımlarımızı ${esc(IG.handle)} hesabımızdan takip edin</p>
+        <a class="btn btn-secondary" href="${esc(IG.url)}" ${EXT}>${IgI()}Instagram’da takip et</a>
+      </div>
+      <div class="profile">
+        <strong>${esc(C.name)}</strong>
+        <p class="handle">${esc(IG.handle)}</p>
+        <p class="city">${esc(C.city)}, ${esc(C.region)}</p>
       </div>
     </div>
   </section>
 
   <!-- Randevu / bilgi formu -->
-  <div class="scallop scallop-lilac" aria-hidden="true"></div>
-  <section id="randevu" class="bg-lilac py-20 lg:py-24">
-    <div class="${wrap} grid items-start gap-12 lg:grid-cols-[.9fr_1.1fr] lg:gap-16">
-      <div>
-        <h2 class="${h2}">Randevu ve bilgi için tek mesaj yeterli.</h2>
-        <p class="mt-4 max-w-md text-lg leading-relaxed">Formu doldurun, hazır mesajınız WhatsApp’ta açılsın. Telefon tuşlarında vakit kaybetmeyin.</p>
-        <ol class="mt-8 space-y-5">${steps.map(([t, d], i) => `<li class="flex gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-plum font-display text-lg font-semibold text-white">${i + 1}</span><div><p class="font-display text-lg font-semibold">${t}</p><p class="max-w-sm text-ink-soft">${d}</p></div></li>`).join("")}</ol>
+  <section id="randevu" class="section">
+    <div class="wrap split">
+      <div class="head">
+        <h2>Randevu ve bilgi için tek mesaj yeterli</h2>
+        <p class="lead">Formu doldurun, hazır mesajınız WhatsApp’ta açılsın. Telefon tuşlarında vakit kaybetmeyin.</p>
+        <ol class="steps">${steps.map(([t, d], i) => `<li><span class="n num">${String(i + 1).padStart(2, "0")}</span><div><h4>${t}</h4><p>${d}</p></div></li>`).join("")}</ol>
       </div>
-      <div class="rounded-[2rem] bg-white p-6 shadow-soft sm:p-9">
-        <form id="booking-form" class="space-y-5">
-          <div><label for="f-name" class="${label}">Adınız${optional}</label><input id="f-name" name="name" type="text" autocomplete="name" class="${field}"></div>
+      <div class="form-card">
+        <form id="booking-form">
+          <div><label class="label" for="f-name">Adınız${optional}</label><input class="field" id="f-name" name="name" type="text" autocomplete="name"></div>
           <fieldset>
-            <legend class="${label}">Patili dostunuz</legend>
-            <div class="mt-1.5 grid grid-cols-2 gap-3">${C.form.petTypes.map(([v, e]) => `<label class="chip block"><input type="radio" name="pet" value="${esc(v)}" required class="sr-only"><span class="flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-2xl border-2 border-plum/25 bg-white px-4 font-display text-lg transition hover:border-plum/60"><span aria-hidden="true">${e}</span>${esc(v)}</span></label>`).join("")}</div>
+            <legend>Patili dostunuz</legend>
+            <div class="seg">${C.form.petTypes.map((v) => `<label><input class="sr-only" type="radio" name="pet" value="${esc(v)}" required><span>${esc(v)}</span></label>`).join("")}</div>
           </fieldset>
-          <div><label for="f-service" class="${label}">Hizmet / Ürün</label>
-            <select id="f-service" name="service" required class="${field}"><option value="" disabled selected>Seçiniz</option>${serviceOptions}<option value="${esc(C.form.other)}">${esc(C.form.other)}</option></select></div>
-          <div id="hotel-note" class="hidden rounded-2xl border-2 border-dashed border-plum/30 bg-lilac/60 p-4">
-            <p class="font-display text-lg font-semibold">Köpek Oteli için kısa hatırlatma</p>
-            <p class="mt-1 leading-relaxed text-ink-soft">${esc(H.formReminder)} <a href="#otel" class="font-bold text-plum-dark underline underline-offset-4">Otel kurallarını okuyun.</a></p>
-            <label class="mt-3 flex min-h-12 cursor-pointer items-center gap-3 font-bold"><input id="f-hotel-ready" type="checkbox" name="hotelReady" class="h-6 w-6 shrink-0 cursor-pointer accent-plum">${esc(H.formCheck)}</label>
+          <div><label class="label" for="f-service">Hizmet / ürün</label>
+            <select class="field" id="f-service" name="service" required><option value="" disabled selected>Seçiniz</option>${serviceOptions}<option value="${esc(C.form.other)}">${esc(C.form.other)}</option></select></div>
+          <div id="hotel-note" class="hotel-note" hidden>
+            <strong>Köpek oteli için kısa hatırlatma</strong>
+            ${esc(H.formReminder)} <a class="link" href="#otel">Otel kurallarını okuyun</a>
+            <label><input id="f-hotel-ready" type="checkbox" name="hotelReady">${esc(H.formCheck)}</label>
           </div>
-          <div class="grid items-end gap-5 sm:grid-cols-2">
-            <div><label for="f-date" class="${label}">Tercih ettiğiniz gün${optional}</label><input id="f-date" name="date" type="date" class="${field}"></div>
-            <div><label for="f-slot" class="${label}">Saat aralığı${optional}</label><select id="f-slot" name="slot" class="${field}">${C.form.slots.map((s) => `<option>${esc(s)}</option>`).join("")}</select></div>
+          <div class="two">
+            <div><label class="label" for="f-date">Tercih ettiğiniz gün${optional}</label><input class="field" id="f-date" name="date" type="date"></div>
+            <div><label class="label" for="f-slot">Saat aralığı${optional}</label><select class="field" id="f-slot" name="slot">${C.form.slots.map((s) => `<option>${esc(s)}</option>`).join("")}</select></div>
           </div>
-          <div><label for="f-note" class="${label}">Notunuz${optional}</label><textarea id="f-note" name="note" rows="3" placeholder="Irkı, yaşı, hassasiyetleri ya da sormak istedikleriniz" class="${field}"></textarea></div>
-          <button type="submit" class="${whatsapp} w-full">${WaI()}WhatsApp’tan Randevu / Bilgi Al</button>
-          <p class="text-sm leading-relaxed text-ink-soft">Mesaj WhatsApp’ta hazır açılır, göndermeden önce düzenleyebilirsiniz. Randevu, bizim onayımızla kesinleşir.</p>
-          <p id="form-status" role="status" class="min-h-[1.5rem] font-bold text-plum-dark"></p>
+          <div><label class="label" for="f-note">Notunuz${optional}</label><textarea class="field" id="f-note" name="note" rows="3" placeholder="Irkı, yaşı, hassasiyetleri ya da sormak istedikleriniz"></textarea></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">${WaI()}WhatsApp’tan randevu / bilgi al</button>
+          <p class="fine">Mesaj WhatsApp’ta hazır açılır, göndermeden önce düzenleyebilirsiniz. Randevu, bizim onayımızla kesinleşir.</p>
+          <p id="form-status" role="status"></p>
         </form>
       </div>
     </div>
   </section>
-  <div class="scallop scallop-lilac scallop-down" aria-hidden="true"></div>
 
   <!-- Konum -->
-  <section id="iletisim" class="py-20 lg:py-24">
-    <div class="${wrap}">
-      <h2 class="${h2} text-center">Bizi ${esc(C.city)}’da bulun</h2>
-      <p class="mx-auto mt-4 max-w-xl text-center text-lg leading-relaxed text-ink-soft">Haritadan yol tarifi alın, gelmeden önce arayın ya da WhatsApp’tan yazın. Sizi ve patili dostunuzu bekliyoruz.</p>
-      <div class="mt-12 grid gap-6 lg:grid-cols-2">
-        <div class="rounded-[2rem] border border-plum/15 bg-white p-6 shadow-soft sm:p-9">
-          <h3 class="font-display text-2xl font-semibold">${esc(C.name)}</h3>
-          <dl class="mt-6 space-y-5">
-            <div><dt class="font-display font-semibold">Adres</dt><dd><address class="not-italic">${esc(address)}</address></dd></div>
-            <div><dt class="font-display font-semibold">Telefon</dt><dd><a href="${telLink}" class="text-2xl font-extrabold text-plum-dark underline decoration-coral decoration-2 underline-offset-4">${esc(C.phoneLabel)}</a></dd></div>
-            <div><dt class="font-display font-semibold">Çalışma saatleri</dt><dd><ul class="mt-2 divide-y divide-plum/10 rounded-2xl bg-sand px-4">${C.hours.map(([d, h]) => `<li class="flex justify-between gap-4 py-2.5"><span>${esc(d)}</span><span class="font-bold">${esc(h)}</span></li>`).join("")}</ul></dd></div>
+  <section id="iletisim" class="section">
+    <div class="wrap">
+      <div class="head">
+        <h2>Bizi ${esc(C.city)}’da bulun</h2>
+        <p class="lead">Haritadan yol tarifi alın, gelmeden önce arayın ya da WhatsApp’tan yazın. Sizi ve patili dostunuzu bekliyoruz.</p>
+      </div>
+      <div class="contact">
+        <div class="info">
+          <h3>${esc(C.name)}</h3>
+          <dl>
+            <div><dt>Adres</dt><dd><address>${esc(address)}</address></dd></div>
+            <div><dt>Telefon</dt><dd><a class="phone" href="${telLink}">${esc(C.phoneLabel)}</a></dd></div>
+            <div><dt>Çalışma saatleri</dt><dd><ul class="rows">${C.hours.map(([d, h]) => `<li><span>${esc(d)}</span><span>${esc(h)}</span></li>`).join("")}</ul></dd></div>
           </dl>
-          <div class="mt-8 flex flex-col gap-3">
-            <a href="${esc(mapsDir)}" ${EXT} class="${primary}">${PinI("h-6 w-6")}Google Haritalar’da Yol Tarifi Al</a>
-            <div class="flex flex-col gap-3 sm:flex-row">
-              <a href="${telLink}" class="${secondary} flex-1">${PhoneI()}Hemen Arayın</a>
-              <a href="${esc(waLink(C.whatsappText))}" ${EXT} class="${whatsapp} flex-1">${WaI()}WhatsApp’tan Yazın</a>
+          <div class="info-actions">
+            <a class="btn btn-primary btn-lg" href="${esc(waLink(C.whatsappText))}" ${EXT}>${WaI()}WhatsApp’tan yazın</a>
+            <div class="pair">
+              <a class="btn btn-secondary btn-lg" href="${esc(mapsDir)}" ${EXT}>${PinI()}Yol tarifi al</a>
+              <a class="btn btn-secondary btn-lg" href="${telLink}">${PhoneI()}Hemen arayın</a>
             </div>
           </div>
-          ${C.showDemoNotes ? '<p class="mt-6 rounded-2xl bg-butter/60 px-4 py-3 text-sm">Demo bilgileri: Telefon, çalışma saatleri ve harita yayından önce doğrulanmalıdır.</p>' : ""}
+          ${C.showDemoNotes ? '<p class="demo-note">Demo bilgileri: Telefon, çalışma saatleri ve harita yayından önce doğrulanmalıdır.</p>' : ""}
         </div>
-        <div class="overflow-hidden rounded-[2rem] border border-plum/15 bg-white shadow-soft">
-          <iframe title="${esc(C.name)} adresinin harita görünümü" src="${esc(mapsEmbed)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="h-full min-h-[24rem] w-full border-0"></iframe>
+        <div class="map">
+          <iframe title="${esc(C.name)} adresinin harita görünümü" src="${esc(mapsEmbed)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<div class="scallop scallop-plum" aria-hidden="true"></div>
-<footer class="bg-plum-deep pb-28 pt-12 text-paper lg:pb-8">
-  <div class="${wrap} grid gap-10 md:grid-cols-3">
-    <div>
-      <p class="font-display text-2xl font-semibold">${esc(C.name)}</p>
-      <p class="mt-2 text-paper/85">Patili dostlarımızın güzellik molası ve huzurlu konaklaması.</p>
-      <a href="${esc(IG.url)}" ${EXT} class="mt-4 inline-flex min-h-11 items-center gap-2 font-extrabold hover:underline">${IgI()}${esc(IG.handle)}</a>
-      <div class="mt-4 flex items-end gap-3 text-peach" aria-hidden="true">${Paw("h-6 w-6 -rotate-12")}${Paw("mb-3 h-6 w-6 rotate-12")}${Paw("h-6 w-6 -rotate-6")}</div>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>${esc(C.name)}</strong>
+        <p>Patili dostlarımızın güzellik molası ve huzurlu konaklaması</p>
+        <a class="ig-link" href="${esc(IG.url)}" ${EXT}>${IgI()}${esc(IG.handle)}</a>
+      </div>
+      <nav aria-label="Alt menü"><ul class="f-links">${nav.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join("")}</ul></nav>
+      <div class="f-contact">
+        <address>${esc(address)}</address>
+        <p><a class="num" href="${telLink}">${esc(C.phoneLabel)}</a></p>
+        <p><a href="${esc(waLink(C.whatsappText))}" ${EXT}>WhatsApp’tan yazın</a></p>
+        <p><a href="${esc(mapsDir)}" ${EXT}>Yol tarifi al</a></p>
+      </div>
     </div>
-    <nav aria-label="Alt menü"><ul class="grid grid-cols-2 gap-x-4 md:grid-cols-1">${nav.map(([id, t]) => `<li><a href="#${id}" class="inline-block py-1.5 hover:underline">${t}</a></li>`).join("")}</ul></nav>
-    <div class="space-y-3">
-      <address class="not-italic">${esc(address)}</address>
-      <p><a href="${telLink}" class="font-extrabold hover:underline">${esc(C.phoneLabel)}</a></p>
-      <p><a href="${esc(waLink(C.whatsappText))}" ${EXT} class="font-extrabold hover:underline">WhatsApp’tan yazın</a></p>
-      <p><a href="${esc(mapsDir)}" ${EXT} class="font-extrabold hover:underline">Yol tarifi al</a></p>
-    </div>
+    <p class="copy">© ${new Date().getFullYear()} ${esc(C.name)}. Tüm hakları saklıdır.</p>
   </div>
-  <p class="${wrap} mt-10 border-t border-paper/20 pt-6 text-sm text-paper/80">© ${new Date().getFullYear()} ${esc(C.name)}. Tüm hakları saklıdır.</p>
 </footer>
 
-<a href="${esc(waLink(C.whatsappText))}" ${EXT} aria-label="WhatsApp’tan yazın" class="fab grid h-14 w-14 place-items-center rounded-full bg-wa text-white shadow-soft transition hover:bg-wa-dark">${WaI("h-7 w-7")}</a>
-<div role="group" aria-label="Hızlı iletişim" class="dock grid grid-cols-2 gap-2 border-t border-plum/15 bg-white/95 backdrop-blur lg:hidden">
-  <a href="${telLink}" class="flex min-h-12 items-center justify-center gap-2 rounded-full bg-plum font-display text-lg font-medium text-white">${PhoneI()}Hemen Ara</a>
-  <a href="${esc(mapsDir)}" ${EXT} class="flex min-h-12 items-center justify-center gap-2 rounded-full border-2 border-plum/30 bg-white font-display text-lg font-medium text-plum-dark">${PinI()}Yol Tarifi</a>
+<div class="dock" role="group" aria-label="Hızlı iletişim">
+  <a class="btn btn-secondary" href="${telLink}">${PhoneI()}Hemen ara</a>
+  <a class="btn btn-secondary" href="${esc(mapsDir)}" ${EXT}>${PinI()}Yol tarifi</a>
+  <a class="btn btn-primary" href="${esc(waLink(C.whatsappText))}" ${EXT}>${WaI()}WhatsApp</a>
 </div>`;
-
 document.title = `${C.name} - ${C.city} | Köpek Oteli, Köpek ve Kedi Kuaförü`;
+const skip = document.getElementById("skip");
+skip.className = "btn btn-secondary btn-sm sr-only";
+skip.addEventListener("focus", () => { skip.classList.remove("sr-only"); skip.style.cssText = "position:fixed;left:16px;top:12px;z-index:60"; });
+skip.addEventListener("blur", () => { skip.classList.add("sr-only"); skip.style.cssText = ""; });
 
 /* ---------- etkileşimler ---------- */
 const $ = (id) => document.getElementById(id);
-
 // Mobil menü
 const menuBtn = $("menu-btn"), menu = $("mobile-menu");
 const setMenu = (open) => {
-  menu.classList.toggle("hidden", !open);
+  menu.hidden = !open;
   menuBtn.setAttribute("aria-expanded", String(open));
   menuBtn.setAttribute("aria-label", open ? "Menüyü kapat" : "Menüyü aç");
-  $("ico-open").classList.toggle("hidden", open);
-  $("ico-close").classList.toggle("hidden", !open);
 };
-menuBtn.addEventListener("click", () => setMenu(menu.classList.contains("hidden")));
+menuBtn.addEventListener("click", () => setMenu(menu.hidden));
 menu.addEventListener("click", (e) => e.target.closest("a") && setMenu(false));
-document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.classList.contains("hidden")) { setMenu(false); menuBtn.focus(); } });
-document.addEventListener("click", (e) => { if (!menu.classList.contains("hidden") && !e.target.closest("header")) setMenu(false); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.hidden) { setMenu(false); menuBtn.focus(); } });
+document.addEventListener("click", (e) => { if (!menu.hidden && !e.target.closest("header")) setMenu(false); });
 matchMedia("(min-width: 1024px)").addEventListener("change", () => setMenu(false));
-
 // Galeri büyütme
-const box = $("lightbox"), boxImg = $("lightbox-img");
-document.querySelectorAll("[data-zoom]").forEach((el) => el.addEventListener("click", () => { boxImg.src = el.dataset.zoom; boxImg.alt = el.dataset.alt; box.showModal(); }));
+const box = $("lightbox"), boxImg = $("lightbox-img"), boxCap = $("lightbox-cap");
+document.querySelectorAll("[data-zoom]").forEach((el) => el.addEventListener("click", () => { boxImg.src = el.dataset.zoom; boxImg.alt = el.dataset.alt; boxCap.textContent = el.dataset.cap || el.dataset.alt; box.showModal(); }));
 box.addEventListener("click", (e) => e.target === box && box.close());
-
-// Fotoğraf yüklenemezse boş kalmasın
-document.querySelectorAll(".photo img").forEach((img) => {
-  const fail = () => img.classList.add("is-broken");
-  img.addEventListener("error", fail);
-  if (img.complete && !img.naturalWidth && img.loading !== "lazy") fail();
-});
-
 // Hizmet / ürün sekmeleri
 const tabs = [...document.querySelectorAll('#svc-tabs [role="tab"]')];
 const panels = tabs.map((t) => $(t.getAttribute("aria-controls")));
 const showTab = (i, focus) => {
-  tabs.forEach((t, j) => { t.setAttribute("aria-selected", String(i === j)); t.tabIndex = i === j ? 0 : -1; panels[j].classList.toggle("hidden", i !== j); });
+  tabs.forEach((t, j) => { t.setAttribute("aria-selected", String(i === j)); t.tabIndex = i === j ? 0 : -1; panels[j].hidden = i !== j; });
   if (focus) tabs[i].focus();
 };
 tabs.forEach((t, i) => {
@@ -572,7 +762,6 @@ tabs.forEach((t, i) => {
     showTab((next + tabs.length) % tabs.length, true);
   });
 });
-
 // Randevu / bilgi formu: mesajı biçimlendirip WhatsApp'ı açar
 const form = $("booking-form"), status = $("form-status");
 const pad = (n) => String(n).padStart(2, "0");
@@ -582,7 +771,7 @@ form.elements.date.min = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(
 const svcSel = $("f-service"), hotelNote = $("hotel-note");
 const isHotel = () => svcSel.value === H.serviceName;
 const syncHotel = () => {
-  hotelNote.classList.toggle("hidden", !isHotel());
+  hotelNote.hidden = !isHotel();
   if (isHotel() && !form.elements.pet.value) form.elements.pet.value = "Köpek";
 };
 svcSel.addEventListener("change", syncHotel);
@@ -607,10 +796,9 @@ form.addEventListener("submit", (e) => {
   window.open(url, "_blank", "noopener");
   status.textContent = "Mesajınız hazırlandı. WhatsApp açılmadıysa ";
   const a = document.createElement("a");
-  a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.className = "underline underline-offset-4"; a.textContent = "buraya dokunun";
+  a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "buraya dokunun";
   status.append(a, ".");
 });
-
 // Menüde bulunulan bölümü işaretle
 const sections = [...document.querySelectorAll("main section[id]")];
 const mark = () => {
