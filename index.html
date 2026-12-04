@@ -322,7 +322,7 @@ const SITE_CONFIG = {
   // --- İşletme bilgileri ---------------------------------------------
   name: "Irmak Pet Kuaför & Otel",
   logoLines: ["Irmak Pet", "Kuaför & Otel"],       // logodaki iki satır
-  values: ["Güven", "Huzur", "Mutluluk", "Eğlence", "Sonsuz sevgi"],   // marka değerleri (Hakkımızda bölümünde tek satır)
+  values: ["Güven", "Huzur", "Mutluluk", "Eğlence"],   // marka değerleri (Hakkımızda bölümünde tek satır)
   street: "17 Eylül Mahallesi, 1051 Sokak No:32",
   city: "Bandırma",
   region: "Balıkesir",
@@ -357,7 +357,7 @@ const SITE_CONFIG = {
     lead: "Misafirimiz sessiz, sakin ve güvenli bir ortamda kendini evinde hissetsin diye birkaç kuralımız var. Rezervasyondan önce gözden geçirmenizi rica ederiz.",
     whatsappButton: "Köpek oteli rezervasyonu / müsaitlik sor",
     whatsappText: "Merhaba, Köpek Oteli için rezervasyon ve müsaitlik bilgisi almak istiyorum.\n\nGiriş tarihi: \nÇıkış tarihi: \nPatili dostumun adı / ırkı / yaşı: ",
-    ctaTitle: "Yer var mı, birlikte bakalım",
+    ctaTitle: "Müsaitlik sorgulayalım",
     ctaText: "Konaklama tarihlerinizi WhatsApp’tan yazın, müsaitliği ve randevu saatini size bildirelim",
     rules: [
       { icon: "health", title: "Giriş ve sağlık şartları", items: [
@@ -465,7 +465,7 @@ const Tag = (n) => `<span class="pet-tag" aria-hidden="true"><svg viewBox="0 0 4
 const nav = [["hizmetler", "Hizmetlerimiz"], ["otel", "Köpek oteli"], ["hakkimizda", "Hakkımızda"], ["galeri", "Galeri"], ["randevu", "Randevu"], ["iletisim", "İletişim"]];
 const groups = [
   { id: "hizmet", tab: "Kuaför ve bakım", title: "Pet kuaför ve bakım hizmetleri", lead: "Irkına, tüy yapısına ve huyuna göre, sakin ve özenli bir bakım", kind: "service", items: C.services },
-  { id: "urun", tab: "Pet shop ve ürünler", title: "Pet shop ve ürün çeşitleri", lead: "Günlük ihtiyaçlardan sevimli detaylara, dostunuz için seçtiklerimiz", kind: "product", items: C.products }
+  { id: "urun", tab: "Pet shop ve ürünler", title: "Pet shop ve ürün çeşitleri", lead: "Kuruyu mama, yaş mama, kıyafet ve aksesuar seçtiklerimiz.", kind: "product", items: C.products }
 ];
 const msg = {
   service: (t) => `Merhaba, “${t}” hizmeti için randevu ve bilgi almak istiyorum.`,
@@ -543,8 +543,8 @@ document.getElementById("app").innerHTML = `
     <div class="wrap">
       <div class="head-row">
         <div class="head">
-          <h2>Dostunuz için ihtiyacı olan her şey tek adreste</h2>
-          <p class="lead">Randevu ve ürün bilgisi için ilgili satırdaki WhatsApp bağlantısına dokunmanız yeterli</p>
+          <h2>Dostunuzun ihtiyaç duyduğu her şey, burada.</h2>
+          <p class="lead">Hizmet ya da ürün satırındaki WhatsApp bağlantısına basın, mesaj hazırlaşır.</p>
         </div>
         <div id="svc-tabs" class="tabs" role="tablist" aria-label="Hizmet ve ürün kategorileri">
           ${groups.map((g, i) => `<button id="tab-${g.id}" class="tab" role="tab" type="button" aria-controls="panel-${g.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${g.tab}</button>`).join("")}
@@ -590,11 +590,11 @@ document.getElementById("app").innerHTML = `
     <div class="wrap about">
       <div class="about-photo">${Img(C.images.about, 900)}</div>
       <div>
-        <h2>Onlar sadece birer evcil hayvan değil, ailemizin bir parçası</h2>
+        <h2>Evcil hayvanlarımız, ailemizin bir parçası.</h2>
         <div class="prose">
-          <p>Düzenli ve özenli bakım, dostlarımızın yalnızca güzel görünmesi için değil, kendilerini rahat hissetmeleri için de önemlidir. Taranmış tüyler, temiz bir deri ve bakımlı patiler günlük hayatlarını kolaylaştırır.</p>
+          <p>Düzenli ve özenli bakım, dostunuzun sadece güzel görünmesi için değil, kendini rahat hissetmesi için de önemlidir. Taranmış tüyler, temiz deri ve bakımlı bir patili, günlük yaşamı kolaylaştırır.</p>
           <p>Her can farklıdır: Kimi meraklıdır, kimi biraz çekingen. Bu yüzden bakım sırasında sakin bir yaklaşım, sabır ve nazik dokunuşlar büyük fark yaratır.</p>
-          <p>Köpek Oteli’mizde de aynı anlayışla, misafirlerimizi güvenli, huzurlu ve sevgi dolu bir ortamda ağırlıyoruz.</p>
+          <p>Köpek Oteli’mizde de aynı anlayışla, misafirlerimizi güvenli ve huzurlu bir ortamda ağırlıyoruz.</p>
         </div>
         <p class="values">${C.values.map(esc).join(" · ")}</p>
         <p class="callout"><strong>Gelmeden önce küçük bir not</strong>Dostunuzun hassasiyetlerini, huylarını ve sevmediği şeyleri bizimle paylaşabilirsiniz.</p>
@@ -634,8 +634,8 @@ document.getElementById("app").innerHTML = `
   <section id="randevu" class="section">
     <div class="wrap split">
       <div class="head">
-        <h2>Randevu ve bilgi için tek mesaj yeterli</h2>
-        <p class="lead">Formu doldurun, hazır mesajınız WhatsApp’ta açılsın. Telefon tuşlarında vakit kaybetmeyin.</p>
+        <h2>Tek bir mesajla randevu ya da bilgi alabilirsiniz.</h2>
+        <p class="lead">Formu doldurun, mesajınız WhatsApp’ta hazır açılır. Telefon tuşlarında vakit kaybetmenize gerek yok.</p>
         <ol class="steps">${steps.map(([t, d], i) => `<li><span class="n num">${String(i + 1).padStart(2, "0")}</span><div><h4>${t}</h4><p>${d}</p></div></li>`).join("")}</ol>
       </div>
       <div class="form-card">
@@ -702,7 +702,7 @@ document.getElementById("app").innerHTML = `
     <div class="footer-grid">
       <div>
         <strong>${esc(C.name)}</strong>
-        <p>Patili dostlarımızın güzellik molası ve huzurlu konaklaması</p>
+        <p>Dostlarımızın güzellik bakımı ve huzurlu konakması.</p>
         <a class="ig-link" href="${esc(IG.url)}" ${EXT}>${IgI()}${esc(IG.handle)}</a>
       </div>
       <nav aria-label="Alt menü"><ul class="f-links">${nav.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join("")}</ul></nav>
